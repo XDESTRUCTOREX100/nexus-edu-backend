@@ -8,6 +8,7 @@ import { Rol } from './entities/rol.entity';
 import { UsuarioRol } from './entities/usuario-rol.entity';
 import { Usuario } from './entities/usuario.entity';
 import { RefreshToken } from './entities/refresh-token.entity';
+import { RegistroAuditoria } from './entities/registro-auditoria.entity';
 import { AdminSecurityController } from './controllers/admin-security.controller';
 import { AuditController } from './controllers/audit.controller';
 import { AuthController } from './controllers/auth.controller';
@@ -29,6 +30,7 @@ import { StudentAccountService } from './services/student-account.service';
       UsuarioRol,
       ParametroGlobal,
       RefreshToken,
+      RegistroAuditoria,
     ]),
     JwtModule.register({
       secret: process.env.JWT_SECRET || 'cambia-esta-clave-en-produccion',
@@ -51,6 +53,7 @@ import { StudentAccountService } from './services/student-account.service';
     RolesGuard,
     JwtModule,
     StudentAccountService,
+    AuditService,
   ],
 })
 export class SeguridadModule {}

@@ -19,7 +19,9 @@ import { PeriodoAcademicoService } from '../services/periodo-academico.service';
 @Controller('curricula/periodos-academicos')
 @UseGuards(JwtAuthGuard, RolesGuard)
 export class PeriodoAcademicoController {
-  constructor(private readonly periodoAcademicoService: PeriodoAcademicoService) {}
+  constructor(
+    private readonly periodoAcademicoService: PeriodoAcademicoService,
+  ) {}
 
   @Post()
   @Roles('ADMIN', 'COORDINADOR', 'administrador')
