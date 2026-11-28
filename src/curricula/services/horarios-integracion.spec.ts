@@ -21,8 +21,10 @@ describe('Modulo Curricular - Prueba de Integración (HorarioService)', () => {
   beforeAll(async () => {
     horarioRepoMock = {
       find: jest.fn().mockResolvedValue([]),
-      create: jest.fn((dto) => dto),
-      save: jest.fn((horario) => Promise.resolve({ id: 1, ...horario })),
+      create: jest.fn((dto: Partial<Horario>): Partial<Horario> => dto),
+      save: jest.fn((horario: Partial<Horario>) =>
+        Promise.resolve({ id: 1, ...horario }),
+      ),
     };
     asignaturaRepoMock = {
       findOne: jest.fn().mockResolvedValue({ id: 1 }),
