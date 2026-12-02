@@ -1,0 +1,10 @@
+services:
+  academic-reports-service:
+    build: .
+    container_name: nexus-academic-reports
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - NODE_ENV=production

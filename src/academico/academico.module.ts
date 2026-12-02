@@ -31,6 +31,7 @@ import { CorteService } from './services/corte.service';
 import { InscripcionService } from './services/inscripcion.service';
 import { MatriculaService } from './services/matricula.service';
 import { RegistroAuditoriaService } from './services/registro-auditoria.service';
+import { AcademicReportsClientService } from './services/academic-reports-client.service';
 
 @Module({
   imports: [
@@ -65,6 +66,7 @@ import { RegistroAuditoriaService } from './services/registro-auditoria.service'
     InscripcionService,
     MatriculaService,
     RegistroAuditoriaService,
+    AcademicReportsClientService,
   ],
   exports: [
     ActividadService,
@@ -74,6 +76,7 @@ import { RegistroAuditoriaService } from './services/registro-auditoria.service'
     InscripcionService,
     MatriculaService,
     RegistroAuditoriaService,
+    AcademicReportsClientService,
   ],
 })
 export class AcademicoModule {}

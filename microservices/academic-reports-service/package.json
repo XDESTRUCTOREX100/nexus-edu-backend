@@ -1,0 +1,24 @@
+{
+  "name": "academic-reports-service",
+  "version": "1.0.0",
+  "description": "Microservicio independiente para generación de reportes y certificados académicos de NexusEdu",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "microservice",
+    "pdf",
+    "academic-reports",
+    "nexusedu"
+  ],
+  "author": "NexusEdu Team",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pdfkit": "^0.16.0"
+  }
+}
